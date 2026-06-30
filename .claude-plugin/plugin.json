@@ -1,0 +1,18 @@
+{
+  "name": "neuroslick",
+  "description": "A collection of skills enabling LLM agents to operate complex deterministic automata with hard gates.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jon Regeimbal"
+  },
+  "homepage": "https://github.com/jregeimbal/neuroslick",
+  "repository": "https://github.com/jregeimbal/neuroslick",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "zeroshot",
+    "multi-agent",
+    "hermes",
+    "automation"
+  ]
+}
