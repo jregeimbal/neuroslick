@@ -1,4 +1,4 @@
-# neuroslick
+# neuroslick-skills
 
 A collection of skills enabling LLM agents to operate complex deterministic automata with hard
 gates. Structured as a Claude Code plugin so it can host many skills over time, in the spirit of
